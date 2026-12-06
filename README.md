@@ -1,68 +1,110 @@
-# Hey there, I'm Antoni! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px" alt="Waving Hand">
-
-🚀 I'm a **C# .NET Full-Stack Developer** based in sunny (sometimes!) **Colchester, UK** 🇬🇧
-
- </br>
 <div align="center">
-  <a href="https://github.com/AntoniDev97">
-    <img alt="Antoni's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=AntoniDev97&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" />
-    </a>
-  <a href="https://github.com/AntoniDev97">
-    <img alt="Antoni's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AntoniDev97&theme=radical&hide_border=true&layout=compact&langs_count=6&cache_seconds=7200" />
-    </a>
-  <img src="https://komarev.com/ghpvc/?username=AntoniDev97&color=blueviolet&style=flat-square" alt="Profile Views" />
-  </div>
-  </br>
 
-💡 I specialize in building robust, scalable back-end systems and APIs within the **.NET ecosystem**. My focus is on writing **clean, maintainable code** and leveraging tools like **ASP.NET MVC/Core** and **Entity Framework Core**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AntoniDev97/AntoniDev97/main/assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AntoniDev97/AntoniDev97/main/assets/banner-light.svg">
+  <img alt="Antoni Christodoulou, Full-Stack Developer: C#, .NET, TypeScript and SQL" src="https://raw.githubusercontent.com/AntoniDev97/AntoniDev97/main/assets/banner-dark.svg" width="100%">
+</picture>
 
-🌱 Currently leveling up my front-end skills! I'm diving deep into **React & Next.js**, aiming to build dynamic, performant, and user-centric web experiences. Excited to bridge the gap between powerful back-ends and engaging UIs.
+<br><br>
 
----
+<a href="https://www.donicodes.co.uk"><img src="https://raw.githubusercontent.com/AntoniDev97/AntoniDev97/main/assets/btn-portfolio.svg" alt="Portfolio" height="44"></a>&nbsp;&nbsp;<a href="https://uk.linkedin.com/in/antoni-christodoulou-582110177"><img src="https://raw.githubusercontent.com/AntoniDev97/AntoniDev97/main/assets/btn-linkedin.svg" alt="LinkedIn" height="44"></a>&nbsp;&nbsp;<a href="https://tcgdrop.co.uk"><img src="https://raw.githubusercontent.com/AntoniDev97/AntoniDev97/main/assets/btn-tcg-drop.svg" alt="TCG Drop" height="44"></a>
 
-### 🛠️ My Tech Toolkit:
+</div>
 
-* **Backend:**
-    <img src="https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" alt="C#"/>
-    <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"/>
-    <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core/MVC"/>
-* **Frontend:**
-    <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
-    <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
-* **Databases:**
-    <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white" alt="SQL Server"/>
-    <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-    <img src="https://img.shields.io/badge/Entity%20Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="EF Core"/>
-* **Tools & Practices:**
-    <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-    <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visual-studio&logoColor=white" alt="Visual Studio"/>
-    <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
+<br>
 
----
+## 👋 About me
 
-### 🌱 What I'm Exploring Now:
+I'm a full-stack developer in **Colchester, UK**. I build software that people rely on every day, and I care about clean, maintainable code, security by default and tests that catch real bugs.
 
-* Building full-stack applications combining **.NET backends** with **React/Next.js frontends**.
-* Deepening my understanding of state management patterns (e.g., Zustand, Redux Toolkit) in React.
-* Experimenting with **MongoDB** for flexible data modeling scenarios.
-* Refining testing strategies across both front-end and back-end.
-* Actively working on enhancing my [personal projects](https://github.com/AntoniDev97?tab=repositories).
+- 💼 **By day** I build and improve internal web systems in the **.NET** ecosystem with **C#, ASP.NET MVC and Core, Entity Framework Core and SQL Server**, shipping new features and automating manual workflows.
+- 🚀 **After hours** I'm the founder of **DoniCodes Ltd**, where I built and run **[TCG Drop](https://tcgdrop.co.uk)**, a live platform for trading card shops, with **Next.js, TypeScript, Supabase and Stripe**.
+- 🎓 **First Class Honours** in Computer Science from the **University of Essex**.
+- 💬 Always happy to talk **.NET, Next.js, Postgres, payments** or anything trading cards.
 
----
+<br>
 
-### 📫 Let's Connect!
+## ⭐ Featured project: TCG Drop
 
-I'm always open to interesting conversations, collaborations, or just chatting about tech!
+<a href="https://tcgdrop.co.uk"><img src="https://raw.githubusercontent.com/AntoniDev97/AntoniDev97/main/assets/tcg-drop.webp" alt="The TCG Drop homepage in a browser window: Claim the drop, with a live drop card and a collection QR code" width="100%"></a>
 
-<p>
-  <a href="https://uk.linkedin.com/in/antoni-christodoulou-582110177" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+**Live stock drops for trading card shops, so nobody has to queue outside from first light.** Collectors claim from their phone the moment stock goes live, pay online or at the counter, and collect in store. I founded it, built it end to end and run it in production.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">🏪 <b>Multi-tenant</b><br>Every shop gets its own storefront, admin dashboard and installable app, all from one codebase.</td>
+    <td width="33%" valign="top">💳 <b>Real payments</b><br>Card payments go straight to each shop's own Stripe account through Stripe Connect, and Stripe Billing runs paid memberships.</td>
+    <td width="33%" valign="top">⚡ <b>Race-safe drops</b><br>Postgres row locks stop stock overselling when everyone hits claim in the same second, and per-person limits keep it fair.</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">🔐 <b>Secure by default</b><br>Row Level Security in Postgres, passwordless sign-in with one-time email codes and Cloudflare Turnstile bot protection.</td>
+    <td width="33%" valign="top">📱 <b>Built for the counter</b><br>Shops scan a collector's QR code in the browser to see what's claimed and paid, and bulk import products from CSV or Excel.</td>
+    <td width="33%" valign="top">🧪 <b>Run in production</b><br>Scheduled jobs, health checks and alerts, and automated tests covering claims under load, payments and permissions.</td>
+  </tr>
+</table>
+
+<p align="center">
+  <code>Next.js 16</code>&nbsp;
+  <code>React 19</code>&nbsp;
+  <code>TypeScript</code>&nbsp;
+  <code>Supabase</code>&nbsp;
+  <code>PostgreSQL</code>
+  <br>
+  <code>Stripe Connect</code>&nbsp;
+  <code>Tailwind CSS</code>&nbsp;
+  <code>Vercel</code>&nbsp;
+  <code>Resend</code>&nbsp;
+  <code>PWA</code>
+  <br><br>
+  <a href="https://tcgdrop.co.uk"><b>Visit tcgdrop.co.uk →</b></a>
 </p>
 
----
+<br>
 
-⚡ **Colchester Fact:** Did you know Colchester is Britain's oldest recorded town? Its history stretches back over 2000 years to before the Roman conquest!
+## 🧰 Tech stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AntoniDev97/AntoniDev97/main/assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AntoniDev97/AntoniDev97/main/assets/stack-light.svg">
+  <img alt="Tech stack. Back end: C#, .NET, Node.js, ASP.NET Core, MVC, EF Core, Stripe. Front end: TypeScript, JavaScript, React, Next.js, Tailwind, HTML. Data: PostgreSQL, Supabase, MongoDB, SQL Server, pgTAP, Row Level Security. Cloud and tooling: Vercel, GitHub Actions, Git, Vitest, Visual Studio, VS Code." src="https://raw.githubusercontent.com/AntoniDev97/AntoniDev97/main/assets/stack-dark.svg" width="100%">
+</picture>
+
+<br>
+
+## 🛠️ More I've built
+
+| Project | What it is | Built with |
+| :-- | :-- | :-- |
+| **[DC Reflections](https://www.dcreflections.co.uk)** | Website for an aesthetics clinic | Next.js, TypeScript, Tailwind CSS, MongoDB |
+| **[Ethan Proctor](https://www.ethanproctor.co.uk)** | Portfolio for a graphic designer | Next.js, TypeScript, Tailwind CSS |
+| **[VouchAbout](https://www.vouchabout.co.uk)** | Directory helping local businesses reach their community | Next.js, TypeScript, Tailwind CSS, Firebase |
+| **[donicodes.co.uk](https://www.donicodes.co.uk)** | My own portfolio ([source](https://github.com/AntoniDev97/Portfolio)) | Next.js, TypeScript, DaisyUI, Motion |
+
+<br>
+
+## 🔭 Right now
+
+- 🚀 Shipping new features for the shops and collectors on TCG Drop
+- 🧪 Building a stronger test foundation: Vitest, property-based and mutation testing, and pgTAP database tests in GitHub Actions
+- 🐘 Going deeper on PostgreSQL: row-level security, locking and query performance
+
+<br>
+
+## 📫 Let's connect
+
+I'm always up for a good conversation about tech, a collaboration or an interesting project. The quickest way to reach me is **[LinkedIn](https://uk.linkedin.com/in/antoni-christodoulou-582110177)**, and you can see more of my work at **[donicodes.co.uk](https://www.donicodes.co.uk)**.
+
+<br>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/AntoniDev97/AntoniDev97/main/assets/divider.svg" width="100%" alt="">
+
+<sub>⚡ <b>Colchester fact:</b> it's Britain's oldest recorded town. Pliny the Elder wrote about Camulodunum in AD 77, and it was the first capital of Roman Britain.</sub>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=AntoniDev97&label=Profile%20views&color=7c3aed&style=flat-square" alt="Profile views">
+
+</div>
