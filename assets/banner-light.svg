@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
   <title id="title">Antoni Christodoulou</title>
-  <desc id="desc">Full-Stack Developer: C#, .NET, TypeScript &amp; SQL. C#, ASP.NET and SQL Server by day. Next.js, Supabase and Stripe after hours. Founder of DoniCodes, building TCG Drop. First Class Honours in Computer Science.</desc>
+  <desc id="desc">Full-Stack Developer: C#, .NET, TypeScript &amp; Next.js. C#, ASP.NET and SQL Server by day. Next.js, Supabase and Stripe after hours. Founder of DoniCodes, building TCG Drop. First Class Honours in Computer Science.</desc>
   <style>
     .rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
     .d1{animation-delay:.12s}.d2{animation-delay:.28s}.d3{animation-delay:.46s}
@@ -50,7 +50,7 @@
   </g>
   <text class="rise" x="600" y="98" text-anchor="middle" font-family="ui-monospace,'Cascadia Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="18" letter-spacing="4" fill="#64748B">HEY THERE, I'M</text>
   <text class="rise d1" x="600" y="174" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,Inter,'Helvetica Neue',Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="-1.5" fill="#0B1020">Antoni Christodoulou</text>
-  <text class="rise d2" x="600" y="224" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,Inter,'Helvetica Neue',Arial,sans-serif" font-size="29" font-weight="600" fill="url(#role)">Full-Stack Developer <tspan fill="#64748B" font-weight="400">·</tspan> C#, .NET, TypeScript &amp; SQL</text>
+  <text class="rise d2" x="600" y="224" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,Inter,'Helvetica Neue',Arial,sans-serif" font-size="29" font-weight="600" fill="url(#role)">Full-Stack Developer <tspan fill="#64748B" font-weight="400">·</tspan> C#, .NET, TypeScript &amp; Next.js</text>
   <g class="rise d3">
     <rect x="300" y="258" width="600" height="50" rx="25" fill="#0F172A" fill-opacity="0.035" stroke="#0F172A" stroke-opacity="0.1"/>
     <path d="M326 277l7 6-7 6" fill="none" stroke="#0891B2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>

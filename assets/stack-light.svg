@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="318" viewBox="0 0 1200 318" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="364" viewBox="0 0 1200 364" role="img" aria-labelledby="title desc">
   <title id="title">Tech stack</title>
-  <desc id="desc">Back end: C#, .NET, Node.js, ASP.NET Core, MVC, EF Core, Stripe. Front end: TypeScript, JavaScript, React, Next.js, Tailwind, HTML. Data: PostgreSQL, Supabase, MongoDB, SQL Server, pgTAP, Row Level Security. Cloud &amp; tooling: Vercel, Actions, Git, Vitest, Visual Studio, VS Code.</desc>
+  <desc id="desc">Back end: C#, .NET, Node.js, ASP.NET Core, MVC, EF Core, Stripe. Front end: TypeScript, JavaScript, React, Next.js, Tailwind, HTML. Data: PostgreSQL, Supabase, MongoDB, SQL Server, pgTAP, Row Level Security. Cloud &amp; tooling: Vercel, Actions, Git, Vitest, Visual Studio, VS Code, Azure DevOps.</desc>
   <style>
     .rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
     .d1{animation-delay:.12s}.d2{animation-delay:.28s}.d3{animation-delay:.46s}
@@ -21,7 +21,7 @@
   </defs>
   <g clip-path="url(#s-clip)">
   <defs>
-    <clipPath id="s-clip"><rect width="1200" height="318" rx="28"/></clipPath>
+    <clipPath id="s-clip"><rect width="1200" height="364" rx="28"/></clipPath>
     <linearGradient id="s-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F3F4FB"/>
     </linearGradient>
@@ -33,10 +33,10 @@
       <stop offset=".7" stop-color="#0891B2"/><stop offset="1" stop-color="#0891B2" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="318" fill="url(#s-bg)"/>
-  <g class="drift-a"><ellipse cx="240" cy="31.8" rx="456" ry="254.4" fill="url(#s-gv)"/></g>
-  <g class="drift-b"><ellipse cx="1008" cy="302.09999999999997" rx="456" ry="228.95999999999998" fill="url(#s-gc)"/></g>
-  <ellipse cx="636" cy="159" rx="312" ry="143.1" fill="url(#s-gp)"/>
+  <rect width="1200" height="364" fill="url(#s-bg)"/>
+  <g class="drift-a"><ellipse cx="240" cy="36.4" rx="456" ry="291.2" fill="url(#s-gv)"/></g>
+  <g class="drift-b"><ellipse cx="1008" cy="345.8" rx="456" ry="262.08" fill="url(#s-gc)"/></g>
+  <ellipse cx="636" cy="182" rx="312" ry="163.8" fill="url(#s-gp)"/>
   <rect x="40" y="50" width="3" height="14" rx="1.5" fill="url(#accent)"/>
   <text x="52" y="62" font-family="ui-monospace,'Cascadia Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="700" letter-spacing="2.2" fill="#64748B">BACK END</text>
   <g><title>C#</title><svg x="51.16667" y="84" width="64" height="64" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
@@ -312,7 +312,9 @@
         
   </svg></g>
   <text x="1116.83333" y="276" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,Inter,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="600" fill="#334155">VS Code</text>
-  <rect x="216" y="316.5" width="768" height="1.5" fill="url(#s-edge)" opacity=".9"/>
-  <rect x=".5" y=".5" width="1199" height="317" rx="27.5" fill="none" stroke="#0F172A" stroke-opacity="0.1"/>
+  <rect x="905" y="300" width="116" height="30" rx="15" fill="#0F172A" fill-opacity="0.049" stroke="#0F172A" stroke-opacity="0.1"/>
+  <text x="963" y="319.5" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,Inter,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#334155">Azure DevOps</text>
+  <rect x="216" y="362.5" width="768" height="1.5" fill="url(#s-edge)" opacity=".9"/>
+  <rect x=".5" y=".5" width="1199" height="363" rx="27.5" fill="none" stroke="#0F172A" stroke-opacity="0.1"/>
   </g>
 </svg>
