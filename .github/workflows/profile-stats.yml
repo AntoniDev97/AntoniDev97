@@ -1,0 +1,59 @@
+name: Redraw profile stats
+
+on:
+  schedule:
+    - cron: '23 2 * * *' # every night, 02:23 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - '.github/workflows/profile-stats.yml'
+
+# Read-only unless a job asks for more.
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # to commit the two redrawn SVGs
+    steps:
+      # Actions are pinned to full commit SHAs; Dependabot keeps them current.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+
+      - name: Test
+        run: node --test 'scripts/**/*.test.mjs'
+
+      - name: Draw stats.svg and months.svg
+        run: node scripts/build-stats.mjs
+        env:
+          GH_LOGIN: ${{ github.repository_owner }}
+          # PROFILE_STATS_TOKEN is optional: a read-only fine-grained token of your
+          # own. With it, commits, pull requests and reviews in private repos are
+          # counted. Without it the built-in token still draws the calendar,
+          # streaks and totals, private work included. Only totals are ever
+          # drawn: no repository names or contents.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/stats.svg assets/months.svg
+          if git diff --cached --quiet; then
+            echo 'No changes.'
+            exit 0
+          fi
+          git commit -m 'Redraw GitHub stats'
+          git push || { git pull --rebase origin main && git push; }

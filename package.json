@@ -1,0 +1,14 @@
+{
+  "name": "antonidev97-profile",
+  "private": true,
+  "description": "Builds the artwork and nightly GitHub stats for github.com/AntoniDev97. No dependencies.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "assets": "node scripts/build-assets.mjs",
+    "stats": "node scripts/build-stats.mjs",
+    "test": "node --test \"scripts/**/*.test.mjs\""
+  }
+}

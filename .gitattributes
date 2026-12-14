@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.woff2 binary
+*.webp binary
+
+# Drawn by scripts/; collapse them in diffs.
+assets/*.svg linguist-generated=true
+assets/icons/*.svg linguist-generated=true
