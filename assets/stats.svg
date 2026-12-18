@@ -30,7 +30,7 @@
 <text x="36" y="86" class="sans" font-size="32" font-weight="800" letter-spacing="-1" fill="#F4F4F5">On GitHub</text>
 <g class="mono" font-size="13" fill="#A1A1AA">
     <circle class="live" cx="692.6" cy="79.5" r="4" fill="#EF4444"/>
-    <text x="964" y="84" text-anchor="end">redrawn every night · 17 Dec 2026</text>
+    <text x="964" y="84" text-anchor="end">redrawn every night · 18 Dec 2026</text>
   </g>
 </g>
 <g class="rise" style="animation-delay:0.08s">
@@ -78,7 +78,7 @@
 <line x1="364" y1="288" x2="364" y2="332" stroke="#FFFFFF" stroke-opacity=".08"/>
     <rect x="382" y="292" width="36" height="36" rx="10" fill="#DC2626" fill-opacity=".14" stroke="#DC2626" stroke-opacity=".45"/>
     <g transform="translate(391 301) scale(0.75)" fill="none" stroke="#F87171" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></g>
-    <text x="430" y="309" class="sans" font-size="24" font-weight="700" letter-spacing="-.6" fill="#F4F4F5">129</text>
+    <text x="430" y="309" class="sans" font-size="24" font-weight="700" letter-spacing="-.6" fill="#F4F4F5">128</text>
     <text x="430" y="328" class="mono" font-size="12.5" fill="#A1A1AA">active days</text>
 <line x1="564" y1="288" x2="564" y2="332" stroke="#FFFFFF" stroke-opacity=".08"/>
     <rect x="582" y="292" width="36" height="36" rx="10" fill="#DC2626" fill-opacity=".14" stroke="#DC2626" stroke-opacity=".45"/>
