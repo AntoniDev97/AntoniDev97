@@ -32,7 +32,7 @@
 <text x="36" y="88" class="sans" font-size="32" font-weight="800" letter-spacing="-1" fill="#F4F4F5">Month by month</text>
 <g class="mono" font-size="13" fill="#A1A1AA">
     <circle class="live" cx="692.6" cy="81.5" r="4" fill="#EF4444"/>
-    <text x="964" y="86" text-anchor="end">redrawn every night · 21 Dec 2026</text>
+    <text x="964" y="86" text-anchor="end">redrawn every night · 22 Dec 2026</text>
   </g>
 </g>
 <line x1="40" y1="304.5" x2="868" y2="304.5" stroke="#FFFFFF" stroke-opacity=".14"/>
