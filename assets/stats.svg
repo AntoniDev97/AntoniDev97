@@ -29,8 +29,8 @@
 <text x="36" y="50" class="mono" font-size="13" font-weight="600" letter-spacing="2.3" fill="#F87171" text-anchor="start">GITHUB ACTIVITY · PRIVATE REPOS INCLUDED</text>
 <text x="36" y="86" class="sans" font-size="32" font-weight="800" letter-spacing="-1" fill="#F4F4F5">On GitHub</text>
 <g class="mono" font-size="13" fill="#A1A1AA">
-    <circle class="live" cx="692.6" cy="79.5" r="4" fill="#EF4444"/>
-    <text x="964" y="84" text-anchor="end">redrawn every night · 31 Dec 2026</text>
+    <circle class="live" cx="700.4" cy="79.5" r="4" fill="#EF4444"/>
+    <text x="964" y="84" text-anchor="end">redrawn every night · 1 Jan 2027</text>
   </g>
 </g>
 <g class="rise" style="animation-delay:0.08s">
@@ -88,7 +88,7 @@
 <line x1="764" y1="288" x2="764" y2="332" stroke="#FFFFFF" stroke-opacity=".08"/>
     <rect x="782" y="292" width="36" height="36" rx="10" fill="#DC2626" fill-opacity=".14" stroke="#DC2626" stroke-opacity=".45"/>
     <g transform="translate(791 301) scale(0.75)" fill="none" stroke="#F87171" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></g>
-    <text x="830" y="309" class="sans" font-size="24" font-weight="700" letter-spacing="-.6" fill="#F4F4F5">5+ yrs</text>
+    <text x="830" y="309" class="sans" font-size="24" font-weight="700" letter-spacing="-.6" fill="#F4F4F5">6+ yrs</text>
     <text x="830" y="328" class="mono" font-size="12.5" fill="#A1A1AA">on GitHub</text>
   </g>
 <g class="rise" style="animation-delay:0.6s">
@@ -108,15 +108,15 @@
 <g class="rise" style="animation-delay:0.72s">
     <rect x="508" y="362" width="220" height="90" rx="12" fill="#18181B" fill-opacity=".55"/>
     <rect x="508.5" y="362.5" width="219" height="89" rx="11.5" fill="none" stroke="#DC2626" stroke-opacity=".28" stroke-dasharray="3 4"/>
-    <text x="526" y="389" class="mono" font-size="11.5" font-weight="600" letter-spacing="2.1" fill="#F87171" text-anchor="start">2026 SO FAR</text>
-    <text x="526" y="417" class="sans" font-size="20" font-weight="700" letter-spacing="-.3" fill="#F4F4F5">559</text>
+    <text x="526" y="389" class="mono" font-size="11.5" font-weight="600" letter-spacing="2.1" fill="#F87171" text-anchor="start">2027 SO FAR</text>
+    <text x="526" y="417" class="sans" font-size="20" font-weight="700" letter-spacing="-.3" fill="#F4F4F5">0</text>
     <text x="526" y="437" class="mono" font-size="12" fill="#A1A1AA">contributions and counting</text>
   </g>
 <g class="rise" style="animation-delay:0.78s">
     <rect x="744" y="362" width="220" height="90" rx="12" fill="#18181B" fill-opacity=".55"/>
     <rect x="744.5" y="362.5" width="219" height="89" rx="11.5" fill="none" stroke="#DC2626" stroke-opacity=".28" stroke-dasharray="3 4"/>
     <text x="762" y="389" class="mono" font-size="11.5" font-weight="600" letter-spacing="2.1" fill="#F87171" text-anchor="start">CONSISTENCY</text>
-    <text x="762" y="417" class="sans" font-size="20" font-weight="700" letter-spacing="-.3" fill="#F4F4F5">12 of 12 months</text>
+    <text x="762" y="417" class="sans" font-size="20" font-weight="700" letter-spacing="-.3" fill="#F4F4F5">11 of 12 months</text>
     <text x="762" y="437" class="mono" font-size="12" fill="#A1A1AA">with contributions</text>
   </g>
 </svg>
